@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows%207%20SP1%2B-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 7 SP1+" />
   <img src="https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework 4.8" />
   <img src="https://img.shields.io/badge/SQLite-WAL%20%2B%20Backup-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/BrainEno/book-desk?style=flat-square&color=181717" alt="License" /></a>
 </p>
 
 <p>
@@ -76,3 +77,7 @@ build-installer.cmd
 - 生产 EXE 只保留最小冒烟自检；完整业务 / UI 回归与截图工具在独立 `UiTools` 项目，单元测试在 `tests`，均不打入安装包。
 
 GitHub Actions 执行 Debug/Release x86 编译、单元测试、完整自检、UI 截图和离线安装包构建；`v*` 标签发布 Release 与 SHA256SUMS。CI 通过不等于 Win7 实机验收通过。
+
+## 许可证
+
+本项目基于 [Apache License 2.0](LICENSE) 开源。
