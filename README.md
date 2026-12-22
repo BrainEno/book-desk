@@ -1,8 +1,26 @@
-# BOOK DESK · 简易图书管理系统
+<div align="center">
 
-面向小书店的**完全离线**进销存与收银软件：图书、采购、销售、退货、库存、报表和备份，一台 Windows 7 老电脑也能用。
+# BOOK DESK
 
-[下载安装包](https://github.com/BrainEno/win7-book-management/releases/latest) · [真实界面截图（Windows CI）](https://github.com/BrainEno/win7-book-management/actions/workflows/build.yml) · [使用手册](docs/USER_GUIDE.md) · [常见问题](docs/FAQ.md) · [Win7 验收清单](docs/WIN7_ACCEPTANCE.md)
+**面向小书店的完全离线进销存与收银桌面软件**  
+图书资料 · 采购入库 · 销售开单与小票打印 · 盘点报表 · 双重自动备份，Windows 7 SP1 老电脑开箱即用。
+
+<p>
+  <a href="https://github.com/BrainEno/book-desk/releases/latest"><img src="https://img.shields.io/github/v/release/BrainEno/book-desk?style=flat-square&label=Release&color=181717" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/Platform-Windows%207%20SP1%2B-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 7 SP1+" />
+  <img src="https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework 4.8" />
+  <img src="https://img.shields.io/badge/SQLite-WAL%20%2B%20Backup-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
+
+<p>
+  <a href="https://github.com/BrainEno/book-desk/releases/latest"><b>下载离线安装包</b></a> ·
+  <a href="#界面截图windows-ci-实机渲染">实机截图</a> ·
+  <a href="docs/USER_GUIDE.md">使用手册</a> ·
+  <a href="docs/FAQ.md">常见问题</a> ·
+  <a href="docs/WIN7_ACCEPTANCE.md">Win7 验收清单</a>
+</p>
+
+</div>
 
 ## 界面截图（Windows CI 实机渲染）
 
